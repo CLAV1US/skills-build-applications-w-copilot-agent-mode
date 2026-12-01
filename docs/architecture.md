@@ -54,3 +54,11 @@ Record the commands you run and what each failure means.
   - Meaning: Confirms React, Router, API typing, and Vite production bundling compile successfully.
 
 Run the data suite first, then the API suite, and then the frontend suite. Rerun the relevant build after each tier reaches its contract tests, and finish with both build commands.
+
+## Manual integration verification
+
+- Activities displayed the seeded run and cycle records.
+- Teams displayed Octocats and Robocats with one member each.
+- The leaderboard displayed Octocats with 40 points and Robocats with 25 points.
+- Workout suggestions displayed the Intervals workout for the seeded Mona user.
+- While the API was stopped, Activities displayed `Unable to load activities`. After the API restarted, the seeded activities loaded again.
