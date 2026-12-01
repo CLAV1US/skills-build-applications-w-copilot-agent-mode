@@ -28,8 +28,6 @@ OctoFit Tracker is a three-tier application for a school fitness program. The st
 
 ## Implementation decisions.
 
- las cuatro pantallas cargaron datos, el error de actividades fue visible mientras el API estaba detenido y los datos regresaron al reiniciarlo
-
 Record your plan here before editing code.
 
 - Presentation tier decision: Use React components under `octofit-tracker/frontend/src/components` for the four capability screens and a shared API client module for relative `/api` requests. Preserve React Router routes and Bootstrap layout, and render explicit loading, empty, success, and accessible error states.
@@ -56,3 +54,11 @@ Record the commands you run and what each failure means.
   - Meaning: Confirms React, Router, API typing, and Vite production bundling compile successfully.
 
 Run the data suite first, then the API suite, and then the frontend suite. Rerun the relevant build after each tier reaches its contract tests, and finish with both build commands.
+
+## Manual integration verification
+
+- Activities displayed the seeded run and cycle records.
+- Teams displayed Octocats and Robocats with one member each.
+- The leaderboard displayed Octocats with 40 points and Robocats with 25 points.
+- Workout suggestions displayed the Intervals workout for the seeded Mona user.
+- While the API was stopped, Activities displayed `Unable to load activities`. After the API restarted, the seeded activities loaded again.
