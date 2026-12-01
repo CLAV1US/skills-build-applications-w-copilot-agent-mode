@@ -28,6 +28,8 @@ OctoFit Tracker is a three-tier application for a school fitness program. The st
 
 ## Implementation decisions.
 
+ las cuatro pantallas cargaron datos, el error de actividades fue visible mientras el API estaba detenido y los datos regresaron al reiniciarlo
+
 Record your plan here before editing code.
 
 - Presentation tier decision: Use React components under `octofit-tracker/frontend/src/components` for the four capability screens and a shared API client module for relative `/api` requests. Preserve React Router routes and Bootstrap layout, and render explicit loading, empty, success, and accessible error states.
